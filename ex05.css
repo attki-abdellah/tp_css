@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+}
+.serre { 
+  line-height: 2ex; background-color: #fff3cd; 
+}
+.aere  { 
+  line-height: 4ex; background-color: #d4edda;
+}
+.c20 { 
+  width: 20ch; border: 2px solid #0070c0;
+}
+.c40 { 
+  width: 40ch; border: 2px solid #e74c3c;
+}
+/*
+Q1- Oui, les 20 zéros remplissent exactement
+   le bloc .c20, car 20ch = la largeur de
+   20 caractères "0".
+
+Q2-Avec Times New Roman, la forme des lettres
+   change. Les blocs .c20 et .c40 deviennent
+   plus étroits et l'interligne diminue, car
+   ch et ex dépendent de la police.
+*/
