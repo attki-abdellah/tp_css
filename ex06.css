@@ -1,0 +1,37 @@
+body {
+  margin: 0; color: white;
+}
+h1 {
+    font-size: 6vmax;
+    color: #e74c3c;
+    text-align: center;
+    margin: 0;
+}
+.largeur { 
+  width: 50vw; background-color: blueviolet; 
+}
+.hauteur {
+    width: 200px;
+    height: 30vh;
+    background-color: #0a64bd;
+}
+.circle {
+    width: 20vmin;
+    height: 20vmin;
+    border-radius: 50%;
+    background-color: #3498db;
+}
+.grand { 
+  width: 50vmax; background-color: #16a085; 
+}
+/*
+Q1-Fenêtre de 1200 x 800 px :
+   50vw   = 600px
+   30vh   = 240px
+   20vmin = 160px
+   50vmax = 600px
+
+Q2-En mode portrait, le bloc .grand (50vmax)
+   devient différent de 50vw, car vmax suit
+   alors la hauteur de la fenêtre.
+*/
