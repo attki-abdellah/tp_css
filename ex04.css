@@ -1,0 +1,29 @@
+html { 
+  font-size: 10px;
+}
+div  {
+  font-size: 20px;
+}
+div p {
+    font-size: 1.2em;
+div p span {
+    font-size: 1.5em;  
+    color: #e74c3c;
+}
+  div p.racine {
+    font-size: 2rem;     
+    color: #0b6fbf;
+}
+  /*
+Q1- Quand div passe à 30px :
+   - texte du div : 30px
+   - paragraphe : 1.2em = 36px
+   - span : 1.5em = 54px
+   Le paragraphe .racine reste à 20px,
+   car rem dépend de la racine html.
+
+Q2-Quand html passe à 15px :
+   le paragraphe .racine passe de 20px à 30px
+   (2 x 15). Les autres ne changent pas,
+   car div a une taille fixe en px.
+*/
