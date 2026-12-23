@@ -1,0 +1,8 @@
+h1 {
+color: blue;
+background-color: lightblue;
+}
+h2{
+  color: orange;
+}
+/* Q2-Non, le h2 reste vert. Les deux règles ont la même spécificité, donc la dernière déclarée gagne : la balise <style> est placée après le <link>. */
